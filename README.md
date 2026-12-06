@@ -1,6 +1,6 @@
-[![Naman Mahendra | Software engineer building mobile products](images/introduction.jpg)](https://namanmahendra.com/professional)
+[![Naman Mahendra | Software engineer and builder](images/software-engineer-and-builder.jpg)](https://namanmahendra.com/professional)
 
-I’m a software engineer at **Blinkit (Eternal)**. I started in Android and still enjoy finding out why an app is slow. Outside work, I build products at **Ziro Labs** and put early versions in people’s hands.
+I’m a software engineer at **Blinkit (Eternal)**. I work on product features, performance, and the systems that help engineers ship reliable software. Outside work, I build products at **Ziro Labs** and put early versions in people’s hands.
 
 [Portfolio](https://namanmahendra.com/professional) · [Published apps](https://namanmahendra.com/professional#apps-title) · [Activity](https://namanmahendra.com/professional#activity-heading) · [LinkedIn](https://www.linkedin.com/in/naman-mahendra/)
 
