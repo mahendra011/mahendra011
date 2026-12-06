@@ -1,21 +1,23 @@
-<img align="right" width="112" height="112" src="https://raw.githubusercontent.com/mahendra011/mahendra011/main/portrait.jpg" alt="Naman Mahendra">
+[![Naman Mahendra | Software engineer building mobile products](images/introduction.jpg)](https://namanmahendra.com/professional)
 
-# Hi, I’m Naman.
+I’m a software engineer at **Blinkit (Eternal)**. I started in Android and still enjoy finding out why an app is slow. Outside work, I build products at **Ziro Labs** and put early versions in people’s hands.
 
-I’m a software engineer and builder with roots in Android. At Blinkit (Eternal), I work on how the app runs and what people can do with it. Outside work, I build small products, put them in people’s hands, and use what I learn to decide what comes next.
+[Portfolio](https://namanmahendra.com/professional) · [Published apps](https://namanmahendra.com/professional#apps-title) · [Activity](https://namanmahendra.com/professional#activity-heading) · [LinkedIn](https://www.linkedin.com/in/naman-mahendra/)
 
-[My portfolio](https://namanmahendra.com/professional) · [Personal notes](https://namanmahendra.com/personal) · [LinkedIn](https://www.linkedin.com/in/naman-mahendra/)
+## What I’m building
 
-## Independent projects
+<a href="https://capybarahangouts.com/"><img src="images/capybara.jpg" alt="Explore Capybara" width="49%"></a> <a href="https://zirolabs.co/"><img src="images/ziro-labs.jpg" alt="Visit Ziro Labs" width="49%"></a>
 
-- **[Capybara](https://capybarahangouts.com/)** helps people meet offline. Find a nearby hangout, ask the host to join, or make a plan of your own.
-- **[Ziro Labs](https://zirolabs.co/)** is my independent product studio. I build tools for specific jobs, like calculating a picture mat before cutting it or working out how much to bid at an auction after fees.
-- **[Goalz](https://github.com/mahendra011/Goalz)** puts a countdown to one goal on your home screen. You can explore the source here on GitHub.
+**[Capybara](https://capybarahangouts.com/)** started with a familiar problem. You want to go out, but you need someone to go with. Open the map to find a nearby hangout, request to join, or host one yourself.
 
-## Engineering
+**[Ziro Labs](https://zirolabs.co/)** is my independent product studio. I make tools for specific decisions, like where to cut a picture mat or how much to bid at an auction after fees. One project you can explore here is **[Goalz](https://github.com/mahendra011/Goalz)**, a home-screen countdown for one goal.
 
-**Blinkit (Eternal).** I led Android delivery for the Gurugram ambulance launch, from patient pickup to live trip tracking. On the performance side, I used Perfetto to find startup bottlenecks and cut slow cold-start times by 60%.
+## Work I’m proud of
 
-**Josh Talks.** I built peer-to-peer calling on Android and fixed a reliability issue that raised daily call success from 66% to 91%.
+| Project | My contribution |
+| --- | --- |
+| **Blinkit Ambulance** | Led Android delivery for the Gurugram launch, from patient pickup to live trip tracking. |
+| **Blinkit app performance** | Used Perfetto to find startup bottlenecks and cut slow cold-start times by **60%**. |
+| **Josh Talks calling** | Built peer-to-peer calling on Android and fixed a reliability issue that raised daily call success from **66% to 91%**. |
 
-[Browse my published apps](https://namanmahendra.com/professional#apps-title) · [Explore my activity](https://namanmahendra.com/professional#activity-heading)
+[More about my engineering work](https://namanmahendra.com/professional#engineering-title) · [Outside work](https://namanmahendra.com/personal)
